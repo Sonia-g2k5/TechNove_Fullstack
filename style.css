@@ -1,0 +1,278 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  padding-top: 56px;
+  font-family: 'Segoe UI', sans-serif;
+  background: #dc3545; /* red */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ================= HOME ================= */
+.home-section {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+.home-img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* Stats bar */
+.stats-bar {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  padding: 20px 0;
+  color: white;
+  text-align: center;
+}
+
+/* ================= ABOUT / SERVICES / WORK / TERMS ================= */
+.about-section {
+  padding: 80px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #dc3545; /* red */
+}
+
+.about-box {
+  max-width: 700px;
+  padding: 40px;
+  text-align: center;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.15); /* transparent white */
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.about-box p {
+  color: #ffffff;
+}
+
+/* Hover → WHITE */
+.about-box:hover {
+  background: #ffffff;
+  color: #dc3545;
+  transform: translateY(-5px);
+}
+
+.about-box:hover h2,
+.about-box:hover p {
+  color: #dc3545;
+}
+
+/* ================= WORKFLOW / TECHNOLOGY / TEAMS ================= */
+.workflow-section {
+  padding: 60px 20px;
+  background: #dc3545; /* red */
+  text-align: center;
+}
+
+.workflow-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: #ffffff;
+}
+
+.workflow-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.workflow-box {
+  width: 230px;
+  padding: 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.15);
+  transition: 0.3s ease;
+  color: #ffffff;
+}
+
+.workflow-box p {
+  color: #ffffff;
+}
+
+/* Hover → WHITE */
+.workflow-box:hover {
+  background: #ffffff;
+  color: #dc3545;
+  transform: translateY(-5px);
+}
+
+.workflow-box:hover p,
+.workflow-box:hover h5 {
+  color: #dc3545;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background: #dc3545 !important;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffffff !important;
+  text-decoration: underline;
+}
+
+/* Search icon */
+.search-icon-wrapper i {
+  color: #ffffff;
+}
+
+.search-icon-wrapper i:hover {
+  color: #ffffff;
+}
+
+/* ================= VIEW COUNTER ================= */
+#viewCounter {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: #ffffff;
+  color: #dc3545;
+  font-size: 13px;
+  padding: 6px 10px;
+  border-radius: 15px;
+  z-index: 99999;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+  background: #ffffff;
+  color: #dc3545;
+  text-align: center;
+  padding: 20px;
+}
+/* ================= MEGA FOOTER ================= */
+.mega-footer {
+  background: #ffffff;
+  padding: 60px 0 30px;
+  color: #dc3545;
+}
+
+.footer-title {
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #dc3545;
+  transition: 0.3s;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-social i {
+  font-size: 18px;
+  margin-right: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-social i:hover {
+  color: #000;
+}
+
+.footer-divider {
+  margin: 30px 0 15px;
+}
+
+.footer-bottom {
+  text-align: center;
+  font-size: 13px;
+}
+/* ================= CLIENT REVIEWS ================= */
+.reviews-section {
+  padding: 80px 20px;
+  background: #dc3545; /* red background */
+  text-align: center;
+}
+
+.section-title {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 50px;
+}
+
+.review-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 30px;
+  border-radius: 15px;
+  color: #ffffff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.review-box p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.review-box h6 {
+  font-weight: 600;
+  margin: 0;
+  color: #ffffff;
+}
+
+/* Hover effect */
+.review-box:hover {
+  background: #ffffff;
+  color: #dc3545;
+  transform: translateY(-6px);
+}
+
+.review-box:hover p,
+.review-box:hover h6 {
+  color: #dc3545;
+}
+
+.home-section {
+  position: relative;
+  height: 100vh;
+}
+
+.home-img {
+  height: 100vh;
+  object-fit: cover;
+}
